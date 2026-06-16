@@ -1,16 +1,27 @@
-## Hi there 👋
+# hey, i'm just here
 
-<!--
-**babablackpanther01010/babablackpanther01010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+currently building stuff, breaking stuff, and then spending hours figuring out why it broke.
 
-Here are some ideas to get you started:
+* working on random projects
+* learning as i go
+* open to collabs if the idea sounds fun
+* probably debugging something right now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## tech
+
+react • django • mysql • git
+
+## fun fact
+
+every project starts with:
+
+```javascript
+console.log("this should be easy");
+```
+
+and somehow ends with:
+
+```javascript
+console.log("why is this happening");
+```
+
